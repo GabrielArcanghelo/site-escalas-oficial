@@ -1,0 +1,75 @@
+<body>
+  <div class="container">
+    <section class="screen active">
+      <div class="header">
+        <h2 class="title">Cadastro de Membros</h2>
+      </div>
+
+      <div class="form-container">
+        <!-- Formulário com Reactive Forms -->
+        <form [formGroup]="cadastroForm" (ngSubmit)="cadastro()">
+          <div class="input-group">
+            <label for="registerEmail">Email:</label>
+            <input
+              type="email"
+              id="registerEmail"
+              formControlName="email"
+              placeholder="joao@gmail.com"
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="registerName">Nome:</label>
+            <input
+              type="text"
+              id="registerName"
+              formControlName="nome"
+              placeholder="Francisco da Silva"
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="registerPhone">Telefone:</label>
+            <input
+              type="tel"
+              id="registerPhone"
+              formControlName="telefone"
+              placeholder="(00) 00000-0000"
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="registerFunction">Função:</label>
+            <input
+              type="text"
+              id="registerFunction"
+              formControlName="funcao"
+              placeholder="Função no ministério"
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="registerSenha">Senha:</label>
+            <input
+              type="password"
+              id="registerSenha"
+              formControlName="senha"
+              placeholder="******"
+            />
+          </div>
+          <p style="color: red; margin-top: 10px">
+            {{ erroMsg }}
+          </p>
+
+          <!-- Botões -->
+          <div class="button-group">
+            <button class="btn-voltar" type="button" (click)="goToLogin()">
+              Voltar para Login
+            </button>
+            <button class="btn-cadastrar" type="submit">Cadastrar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </div>
+</body>

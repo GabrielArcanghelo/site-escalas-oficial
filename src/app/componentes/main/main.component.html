@@ -1,0 +1,72 @@
+<link rel="stylesheet" href="main.component.css" />
+
+<body class="bg-light">
+  <h1 class="text-start">Escala Mensal - Técnica</h1>
+  <main class="container py-4">
+    <!-- SOM ----------------------------------------------->
+    <section id="som" class="mb-5">
+      <div class="section-card">
+        <h2 class="section-title">🎧 Som</h2>
+
+        <table class="table table-striped table-hover">
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Responsável</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let linha of tabelaSom">
+              <td>{{ linha[0] }}</td>
+              <td>{{ linha[1] }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TRANSMISSÃO --------------------------------------->
+    <section id="transmissao" class="mb-5">
+      <div class="section-card">
+        <h2 class="section-title">📡 Transmissão</h2>
+
+        <table class="table table-striped table-hover">
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Responsável</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let linha of tabelaTransmissao">
+              <td>{{ linha[0] }}</td>
+              <td>{{ linha[1] }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PROJEÇÃO ------------------------------------------>
+    <section id="projecao" class="mb-5">
+      <div class="section-card">
+        <h2 class="section-title">🖥 Projeção</h2>
+
+        <table class="table table-striped table-hover">
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Responsável</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let linha of tabelaProjecao">
+              <td>{{ linha[0] }}</td>
+              <td>{{ linha[1] }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>

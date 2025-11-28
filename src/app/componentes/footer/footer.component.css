@@ -1,0 +1,20 @@
+.footer {
+  width: 100%;
+  background-color: rgb(111, 158, 111);
+  color: #fff;
+  padding: 10px 0;
+  text-align: center;
+  font-size: 14px;
+  bottom: 0;
+  left: 0;
+}
+
+.img-igreja {
+  padding-bottom: 5px;
+  width: 30px;
+  height: 30px;
+}
+
+p {
+  font-weight: bold;
+}

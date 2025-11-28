@@ -1,0 +1,52 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(111, 158, 111);
+}
+
+.img-igreja {
+  width: 30px;
+  height: 30px;
+}
+
+h1 {
+  font-size: 20px !important;
+  color: white;
+}
+
+.user-btn {
+  padding: 5px 10px;
+  background-color: rgb(54, 94, 48);
+  border-radius: 5px;
+}
+
+.btn-sair {
+  cursor: pointer;
+  color: rgb(148, 6, 6);
+}
+
+nav {
+  justify-content: center;
+  margin: 10px;
+  padding-bottom: 10px;
+  border-bottom: 4px solid rgb(111, 158, 111);
+  border-radius: 5px;
+}
+
+.nav-link {
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  background-color: rgb(111, 158, 111);
+}
